@@ -4,17 +4,17 @@ Practical web development assignments for **Units 1–5** using HTML, CSS, and J
 
 - **Roll Number:** `RU-26-01991`
 - **Repository:** [Sriparno-Chakraborty/RU-26-01991](https://github.com/Sriparno-Chakraborty/RU-26-01991)
-- **Live Portfolio (Unit 5):** [https://sriparno-chakraborty.github.io/RU-26-01991/Unit-5/](https://sriparno-chakraborty.github.io/RU-26-01991/Unit-5/)
+- **Live Portfolio (Unit 5):** [https://sriparno-chakraborty.github.io/RU-26-01991/Unit-5/](https://sriparno-chakraborty.github.io/RU-26-01991/Unit 5/)
 
 ## Units
 
 | Unit | Project | Live Preview |
 | :--- | :--- | :--- |
-| **Unit 1** | Personal Profile (HTML) | [View](https://sriparno-chakraborty.github.io/RU-26-01991/Unit-1/) |
-| **Unit 2** | Event Registration Form (HTML) | [View](https://sriparno-chakraborty.github.io/RU-26-01991/Unit-2/) |
-| **Unit 3** | Student Card (HTML & CSS) | [View](https://sriparno-chakraborty.github.io/RU-26-01991/Unit-3/) |
-| **Unit 4** | Simple Calculator (HTML, CSS & JS) | [View](https://sriparno-chakraborty.github.io/RU-26-01991/Unit-4/) |
-| **Unit 5** | Personal Portfolio (GitHub Pages) | [View](https://sriparno-chakraborty.github.io/RU-26-01991/Unit-5/) |
+| **Unit 1** | Personal Profile (HTML) | [View](https://sriparno-chakraborty.github.io/RU-26-01991/Unit 1/) |
+| **Unit 2** | Event Registration Form (HTML) | [View](https://sriparno-chakraborty.github.io/RU-26-01991/Unit 2/) |
+| **Unit 3** | Student Card (HTML & CSS) | [View](https://sriparno-chakraborty.github.io/RU-26-01991/Unit 3/) |
+| **Unit 4** | Simple Calculator (HTML, CSS & JS) | [View](https://sriparno-chakraborty.github.io/RU-26-01991/Unit 4/) |
+| **Unit 5** | Personal Portfolio (GitHub Pages) | [View](https://sriparno-chakraborty.github.io/RU-26-01991/Unit 5/) |
 
 Each folder includes its source files and `Output_Screenshot.png`.
 
