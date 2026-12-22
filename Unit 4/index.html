@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator — Unit 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calc-card">
+    <header class="calc-head">
+      <span class="tag">UNIT 04</span>
+      <h1>Simple Calculator</h1>
+      <p>Enter two numbers and choose an operation.</p>
+    </header>
+
+    <div class="inputs">
+      <label for="num1">
+        First Number
+        <input id="num1" type="number" step="any" placeholder="0">
+      </label>
+      <label for="num2">
+        Second Number
+        <input id="num2" type="number" step="any" placeholder="0">
+      </label>
+    </div>
+
+    <div class="ops" role="group" aria-label="Arithmetic operations">
+      <button id="addBtn" type="button" data-op="add">+ Add</button>
+      <button id="subBtn" type="button" data-op="subtract">- Subtract</button>
+      <button id="mulBtn" type="button" data-op="multiply">&times; Multiply</button>
+      <button id="divBtn" type="button" data-op="divide">&divide; Divide</button>
+    </div>
+
+    <section class="result-box" aria-live="polite">
+      <span class="result-label">Result</span>
+      <p id="result" class="result-value">--</p>
+      <p id="status" class="status-text">Waiting for input.</p>
+    </section>
+
+    <button id="clearBtn" type="button" class="clear-btn">Clear</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

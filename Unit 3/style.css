@@ -1,0 +1,221 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  background: #141224;
+  color: #f6f3ee;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 32px;
+  background: #141224;
+  border-bottom: 1px solid #2d2846;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge-tag {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #e59a3c;
+  color: #141224;
+  font-weight: 700;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #b7b0c9;
+}
+
+.stage {
+  min-height: calc(100vh - 59px);
+  display: grid;
+  place-items: center;
+  padding: 32px 20px;
+}
+
+/* Student Card (Box Model + subtle hover) */
+.id-card {
+  width: 100%;
+  max-width: 470px;
+  padding: 26px;
+  margin: 12px auto;
+  border: 1px solid #3c355c;
+  border-radius: 18px;
+  background: #1f1b36;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  transition: border-color 0.2s ease;
+}
+
+.id-card:hover {
+  border-color: #6b9ac4;
+}
+
+.ribbon {
+  height: 6px;
+  border-radius: 4px;
+  background: #d97757;
+  margin-bottom: 20px;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.photo-box {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid #e59a3c;
+  flex-shrink: 0;
+}
+
+.avatar-default {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #28233f;
+  overflow: hidden;
+}
+
+.avatar-head {
+  position: absolute;
+  top: 18px;
+  left: 50%;
+  width: 30px;
+  height: 30px;
+  margin-left: -15px;
+  border-radius: 50%;
+  background: #6f678c;
+}
+
+.avatar-shoulders {
+  position: absolute;
+  bottom: -18px;
+  left: 50%;
+  width: 68px;
+  height: 46px;
+  margin-left: -34px;
+  border-radius: 34px 34px 0 0;
+  background: #554e70;
+}
+
+.photo-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 3px 0;
+  text-align: center;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  background: rgba(20, 18, 36, 0.85);
+  color: #f6f3ee;
+}
+
+.identity {
+  min-width: 0;
+  flex: 1;
+}
+
+.pill {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: #2b3a4a;
+  color: #9ad1d4;
+  font-weight: 600;
+}
+
+.identity h1 {
+  margin: 6px 0 4px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.7rem;
+  line-height: 1.15;
+}
+
+.course {
+  margin: 0;
+  color: #d8cfc4;
+  font-size: 0.95rem;
+}
+
+.bio {
+  margin: 18px 0;
+  padding: 14px;
+  border-radius: 10px;
+  background: #171429;
+  border-left: 3px solid #d97757;
+  color: #ece6de;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+
+.specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 0;
+}
+
+.specs div {
+  padding: 12px;
+  border-radius: 10px;
+  background: #171429;
+  border: 1px solid #2e2947;
+}
+
+.specs dt {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #e59a3c;
+}
+
+.specs dd {
+  margin: 4px 0 0;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.88rem;
+  word-break: break-word;
+}
+
+[contenteditable="true"]:focus {
+  outline: 1px dashed #e59a3c;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (max-width: 600px) {
+  .specs {
+    grid-template-columns: 1fr;
+  }
+
+  .card-top {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .topbar {
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 18px;
+  }
+}
